@@ -1,0 +1,16 @@
+[Unit]
+Description=Tin Can Alley receiver
+After=network.target
+
+[Service]
+User=pi
+SupplementaryGroups=gpio
+EnvironmentFile=/opt/tincan/tincan.env
+# The GPIO library writes small files to its working folder.
+WorkingDirectory=/tmp
+ExecStart=/usr/bin/python3 /opt/tincan/tincan_receiver.py
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

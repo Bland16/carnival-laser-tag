@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tin Can Alley</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
+<link rel="stylesheet" href="/game/css/style.css">
+<script type="module" src="/game/js/main.js"></script>
+</head>
+<body data-receiver="checking">
+<main id="stage">
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <div id="play" inert>
+    <button id="shoot" aria-label="Shoot"></button>
+
+    <header class="marquee">
+      <div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <h1>Tin Can Alley</h1>
+      <p>KNOCK 'EM DOWN · WIN A PRIZE</p>
+    </header>
+
+    <div class="corner left">
+      <button id="fullscreen" class="pill">Fullscreen</button>
+      <span id="muted" class="pill" role="status" hidden>Muted · press M</span>
+    </div>
+    <div class="corner right pill" role="status"><i class="dot" aria-hidden="true"></i><span id="pill-text"></span></div>
+    <div id="banner" class="pill" role="status" hidden>Receiver lost — reconnecting. Space / click still shoots.</div>
+
+    <section id="intro" aria-label="How to play">
+      <p>Knock down every can as fast as you can. Fire when the ring is on a can.<br>Your first shot starts the stopwatch. Don't hit the clown!</p>
+      <div class="levels" role="group" aria-label="Difficulty">
+        <span aria-hidden="true">DIFFICULTY</span>
+        <button data-level="easy">EASY</button>
+        <button data-level="medium">MEDIUM</button>
+        <button data-level="hard">HARD</button>
+      </div>
+    </section>
+
+    <section id="cleared" aria-label="Result" hidden>
+      <h2>Cleared!</h2>
+      <div id="result-time"></div>
+      <p>Accuracy <strong id="result-accuracy"></strong> · Misses <strong id="result-misses"></strong> · Best <strong id="result-best"></strong></p>
+      <p class="again">SHOOT AGAIN TO PLAY</p>
+      <button class="link" data-credits>Credits</button>
+    </section>
+
+    <div id="paused" hidden>Paused</div>
+
+    <section class="counter" aria-label="Scoreboard">
+      <div><div class="cap">TIME</div><div id="time"></div></div>
+      <div class="cans">
+        <div id="progress"><div id="left"></div></div>
+        <div><div class="cap">CANS LEFT</div><div id="level"></div></div>
+      </div>
+      <div class="scores">
+        <div><div class="cap">ACCURACY</div><div id="accuracy"></div></div>
+        <div><div class="cap">BEST TIME</div><div id="best"></div><button id="reset" class="link">Reset best times</button></div>
+      </div>
+    </section>
+  </div>
+
+  <section id="booth" aria-label="Start">
+    <div class="curtain left" aria-hidden="true"></div>
+    <div class="curtain right" aria-hidden="true"></div>
+    <div class="gold-trim" aria-hidden="true"></div>
+    <div class="front">
+      <div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <h1>Tin Can Alley</h1>
+      <p>Shoot when the ring is on a can.<br>Your first shot starts the stopwatch.</p>
+      <button id="open">OPEN THE BOOTH</button>
+      <p class="hint">Turns on sound and full screen · M mutes</p>
+      <button class="link" data-credits>Credits</button>
+    </div>
+    <div class="receiver" role="status">
+      <p class="when-checking">Checking for receiver…</p>
+      <p class="when-up"><i class="dot" aria-hidden="true"></i>Receiver connected</p>
+      <p class="when-down">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3zM12 10v4M12 17h.01"/></svg>
+        <span><strong>Receiver not connected.</strong> Plug the Pi into this computer's USB port. Until then you're in demo mode — press <strong>Space</strong> or click to shoot.</span>
+      </p>
+    </div>
+  </section>
+
+  <div id="announce" class="visually-hidden" aria-live="polite"></div>
+</main>
+
+<dialog id="credits-dialog" aria-labelledby="credits-title">
+  <h2 id="credits-title">Credits</h2>
+  <h3>Made by</h3>
+  <ul>
+    <li><strong>Jack Meehan</strong> CAD, vibration motors, receiver circuit</li>
+    <li><strong>Sarah Bland</strong> 555-timer soldering, the whole gun circuit</li>
+    <li><strong>Both</strong> final assembly</li>
+  </ul>
+  <h3>Music</h3>
+  <ul id="songs"></ul>
+  <h3>Fonts</h3>
+  <ul><li>Rye and Oswald (SIL Open Font License)</li></ul>
+  <form method="dialog"><button class="primary">Back</button></form>
+</dialog>
+
+<dialog id="reset-dialog" aria-labelledby="reset-title">
+  <h2 id="reset-title">Reset best times?</h2>
+  <p>This clears Easy, Medium and Hard.</p>
+  <form method="dialog"><button class="primary" value="keep">Keep them</button><button value="reset">Reset</button></form>
+</dialog>
+</body>
+</html>

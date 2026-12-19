@@ -1,0 +1,9 @@
+planning/
+music/*
+!music/README.txt
+__pycache__/
+.venv/
+.pytest_cache/
+*.lck
+*.kicad_prl
+*-backups/
