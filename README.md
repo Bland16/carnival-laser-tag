@@ -6,9 +6,9 @@
 
 <img src="docs/media/gun-assembled.jpg" alt="The finished 3D-printed blaster in teal, pink and gold" width="420">
 
-[![Watch the demo](docs/media/demo-poster.jpg)](https://github.com/Bland16/carnival-laser-tag/raw/main/docs/media/demo.mp4)
+https://github.com/user-attachments/assets/94eb0ae2-d970-4e68-9d52-2292eb2fbc97
 
-**[Download the demo video](https://github.com/Bland16/carnival-laser-tag/raw/main/docs/media/demo.mp4)** (9 MB download)
+
 
 </div>
 
