@@ -1,3 +1,3 @@
 # 3D-printed parts
 
-Designed by Jack Meehan. The printable files (STL) and the editable CAD files are coming soon.
+Designed by Jack Meehan. Both the printable files (STL) and the editable CAD files are provided.
