@@ -44,8 +44,13 @@ We printed primarily on **Bambu Lab X1 Carbon and P2S printers**, using both **P
 
 Keep the batteries out while soldering or fitting the electronics. Test the circuit outside the enclosure first. **We used small dabs of hot glue to secure both PCBs** after checking their fit. Apply glue at the board edges, clear of solder joints, the tuning potentiometer and the shell seam. Leave the boards accessible for repairs.
 
+| Acrylic component | Quantity | Suggested cut dimensions |
+|---|---:|---|
+| Side windows | 2 | 62 × 18 × 3 mm |
+| Top window | 1 | 58 × 12 × 3 mm |
+
 1. **Dry-fit the printed parts.** Seat the grip in the open shell and check that the shoulder and guard sit flush. Bring the housing halves together by hand. Try both threaded connections without forcing them. If a gap remains, look for support material or a pin that hasn't seated before tightening anything.
-2. **Load the grip.** Install the momentary button and retaining nut. Seat the motors in their recesses and lay the small board in its pocket. Route the switch and motor leads up through the neck, clear of the pins and screw paths. Close the halves and slide the bottom collar up to its stop. Check that the button returns freely.
+2. **Load the grip.** Install the momentary button and retaining nut. Seat the motors in their recesses and lay the small board in its pocket. The grip accommodates up to four 10 mm coin vibration motors. Our final implementation used three motors, mounted in the recessed pockets along the rear of the grip. Route the switch and motor leads up through the neck, clear of the pins and screw paths. Close the halves and slide the bottom collar up to its stop. Check that the button returns freely.
 3. **Populate the housing base.** Seat the hex nuts in the three internal pockets before closing the shell. Place the main board against its guides and lower stop. Center the IR LED in its carrier with the dome facing forward and seat the flange in the front pocket.
 4. **Join the grip and housing.** Feed the leads through the neck opening, seat the grip and connect its wiring. With the split mount, use a short screw from each side rather than one long through-bolt. Check that the screws don't bottom out against one another.
 5. **Route the rear power leads.** Leave enough slack to connect the pod and remove its drawer. Keep wires away from the housing seam and bolt holes. Fit the cover over the alignment pins and tighten the three housing bolts evenly by hand.
