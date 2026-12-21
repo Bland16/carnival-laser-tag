@@ -59,6 +59,6 @@ Switch the blaster off, remove the rear screws and slide out the drawer just far
 
 ## Why the parts are split this way
 
-The grip opens so the board and motors can be laid in from the side instead of threaded through a narrow handle. The battery drawer lets us replace cells without unscrewing the pod. The separate rotating collar solves a different problem: attaching the pod without twisting its wiring.
+The grip opens so the board and motors can be laid in from the side instead of threaded through a narrow handle. The battery drawer lets us replace cells without unscrewing the pod. The separate rotating collar prevents the wires from twisting when attaching the pod.
 
 We kept the barrel mount and opening the same across all four lengths. A longer tube can block more off-axis light, but it doesn't focus the LED or guarantee greater range. To compare difficulty, keep the receiver and distance fixed and move the aim sideways until hits stop registering. Reflections from nearby walls can affect the result.
