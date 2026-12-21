@@ -29,7 +29,7 @@ Let go of the trigger and the blaster fires one invisible flash of infrared ligh
 - [Parts list](hardware/gun/parts-list.xlsx)
 - [3D-printed parts](hardware/cad)
 
-**Known issue:** on a low battery, MOSFET Q2 may not switch on fully and shots can drop out. Fresh AA batteries help.
+**Known issue:** on a low battery, MOSFET Q2 may not switch on fully and shots can drop out. Fresh batteries help.
 
 ## Wire up a target
 
