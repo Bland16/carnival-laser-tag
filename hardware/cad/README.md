@@ -18,7 +18,7 @@ This folder contains the printable parts for our infrared laser tag transmitter.
 | `Grip_bottom_collar.stl` | 1 | Slides over the grip halves to hold the bottom together |
 | `Grip_left.stl` | 1 | One half of the grip and finger guard |
 | `Grip_right.stl` | 1 | Mating half of the grip and finger guard |
-| LED carrier | 1 | Centers the IR LED at the front of the housing |
+| `LED_carrier.stl` | 1 | Centers the IR LED at the front of the housing |
 | `Housing_base.stl` | 1 | Locates the main board and captures the grip and emitter |
 | `Housing_cover.stl` | 1 | Closes the housing while keeping the electronics accessible |
 
