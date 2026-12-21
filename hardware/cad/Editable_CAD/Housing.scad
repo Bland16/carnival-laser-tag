@@ -98,7 +98,8 @@ for(s=[-1,1])
  for(p=bolts) translate([p[0],p[1],-22]) cylinder(d=10,h=44);
 }}
 module screw_cuts(){
- // 2 mm acrylic, 0.25 edge clearance, 2 mm ledges
+// 3 mm acrylic with 0.1 mm additional pocket depth
+// 3.5 mm side ledges and 3 mm top ledge
  for(s=[-1,1]) scale([1,1,s]){
 // Outer acrylic indentation
 translate([-50,165,22])
