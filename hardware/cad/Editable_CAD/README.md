@@ -22,7 +22,7 @@ All dimensions are in **millimeters**. The files are independent: changing a soc
 | | `part = "right";` | `Grip_right.stl` |
 | `Housing.scad` | `part = "base";` | `Housing_base.stl` |
 | | `part = "cover";` | `Housing_cover.stl` |
-| | `part = "led_carrier";` | LED carrier |
+| | `part = "led_carrier";` | `led_carrier.stl` |
 
 ## Barrels.scad
 
