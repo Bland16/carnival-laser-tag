@@ -10,7 +10,7 @@ from gpiozero import Device
 from gpiozero.pins.mock import MockFactory
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "receiver"))
-import tincan_receiver as receiver
+import blaster_receiver as receiver
 
 MS = 1_000_000
 
@@ -26,7 +26,7 @@ def pins():
 @pytest.fixture
 def running(pins):
     """A receiver on mock pins, with its server on a free port."""
-    config = receiver.load_config({"TINCAN_PORT": "0", "TINCAN_POWER_PIN": "21", "TINCAN_MIN_GAP_MS": "50"})
+    config = receiver.load_config({"BLASTER_PORT": "0", "BLASTER_POWER_PIN": "21", "BLASTER_MIN_GAP_MS": "50"})
     hub = receiver.HitHub()
     devices = receiver.watch_sensor(config, hub)
     server = receiver.make_server(config, hub, "127.0.0.1")
@@ -58,7 +58,7 @@ def next_event(stream):
 
 def test_defaults():
     assert receiver.load_config({}) == {"signal_pin": 3, "power_pin": None, "port": 8765, "min_gap_ms": 100}
-    assert receiver.load_config({"TINCAN_POWER_PIN": " 21 "})["power_pin"] == 21
+    assert receiver.load_config({"BLASTER_POWER_PIN": " 21 "})["power_pin"] == 21
 
 
 def test_gate_needs_a_quiet_line_before_each_shot():

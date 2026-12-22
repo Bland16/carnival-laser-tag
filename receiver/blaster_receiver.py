@@ -1,6 +1,6 @@
-"""Tin Can Alley receiver: watches a TSOP38238 and streams each hit to the laptop.
+"""IR Laser Blaster receiver: watches a TSOP38238 and streams each hit to the laptop.
 
-Runs on the Raspberry Pi. Settings come from the environment (see tincan.env).
+Runs on the Raspberry Pi. Settings come from the environment (see blaster.env).
 """
 
 import json
@@ -14,16 +14,16 @@ import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 HEARTBEAT_S = 2.0
-log = logging.getLogger("tincan")
+log = logging.getLogger("blaster")
 
 
 def load_config(env=os.environ):
-    power = env.get("TINCAN_POWER_PIN", "").strip()
+    power = env.get("BLASTER_POWER_PIN", "").strip()
     return {
-        "signal_pin": int(env.get("TINCAN_SIGNAL_PIN", "3")),
+        "signal_pin": int(env.get("BLASTER_SIGNAL_PIN", "3")),
         "power_pin": int(power) if power else None,
-        "port": int(env.get("TINCAN_PORT", "8765")),
-        "min_gap_ms": float(env.get("TINCAN_MIN_GAP_MS", "100")),
+        "port": int(env.get("BLASTER_PORT", "8765")),
+        "min_gap_ms": float(env.get("BLASTER_MIN_GAP_MS", "100")),
     }
 
 

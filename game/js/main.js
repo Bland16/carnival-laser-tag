@@ -6,7 +6,7 @@ import * as logic from './logic.js';
 import { createScene } from './scene.js';
 
 const $ = (id) => document.getElementById(id);
-const BESTS_KEY = 'tincan.best.v1';
+const BESTS_KEY = 'blaster.best.v1';
 const NO_BESTS = { easy: null, medium: null, hard: null };
 const STAGE = { width: 1280, height: 720 };
 

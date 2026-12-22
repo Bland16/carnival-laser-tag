@@ -1,14 +1,14 @@
 [Unit]
-Description=Tin Can Alley receiver
+Description=IR Laser Blaster receiver
 After=network.target
 
 [Service]
 User=pi
 SupplementaryGroups=gpio
-EnvironmentFile=/opt/tincan/tincan.env
+EnvironmentFile=/opt/blaster/blaster.env
 # The GPIO library writes small files to its working folder.
 WorkingDirectory=/tmp
-ExecStart=/usr/bin/python3 /opt/tincan/tincan_receiver.py
+ExecStart=/usr/bin/python3 /opt/blaster/blaster_receiver.py
 Restart=on-failure
 RestartSec=2
 

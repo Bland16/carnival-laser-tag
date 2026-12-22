@@ -14,19 +14,19 @@ if ! /usr/bin/python3 -c "import gpiozero" 2>/dev/null; then
   sudo apt-get install -y python3-gpiozero
 fi
 
-sudo mkdir -p /opt/tincan
-sudo cp tincan_receiver.py /opt/tincan/
+sudo mkdir -p /opt/blaster
+sudo cp blaster_receiver.py /opt/blaster/
 # Keep existing settings when updating.
-[ -f /opt/tincan/tincan.env ] || sudo cp tincan.env /opt/tincan/
+[ -f /opt/blaster/blaster.env ] || sudo cp blaster.env /opt/blaster/
 
-sed "s/^User=.*/User=$(id -un)/" tincan-receiver.service |
-  sudo tee /etc/systemd/system/tincan-receiver.service >/dev/null
+sed "s/^User=.*/User=$(id -un)/" blaster-receiver.service |
+  sudo tee /etc/systemd/system/blaster-receiver.service >/dev/null
 sudo systemctl daemon-reload
-sudo systemctl enable tincan-receiver
-sudo systemctl restart tincan-receiver
+sudo systemctl enable blaster-receiver
+sudo systemctl restart blaster-receiver
 
-echo "Receiver installed. Watch it with: journalctl -fu tincan-receiver"
-if [ "$(hostname)" != "tincan" ]; then
-  echo "The game looks for tincan.local. To use that name, run:"
-  echo "  sudo hostnamectl set-hostname tincan && sudo reboot"
+echo "Receiver installed. Watch it with: journalctl -fu blaster-receiver"
+if [ "$(hostname)" != "blaster" ]; then
+  echo "The game looks for blaster.local. To use that name, run:"
+  echo "  sudo hostnamectl set-hostname blaster && sudo reboot"
 fi

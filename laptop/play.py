@@ -1,4 +1,4 @@
-"""Tin Can Alley: serves the game on this laptop and passes on hits from the Pi."""
+"""IR Laser Blaster: serves the shooting gallery game on this laptop and passes on hits from the Pi."""
 
 import argparse
 import http.client
@@ -15,7 +15,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_PI = "tincan.local:8765"
+DEFAULT_PI = "blaster.local:8765"
 HEARTBEAT_S = 2.0
 PI_TIMEOUT_S = 6.0
 BACKOFF_S = (0.5, 1, 2, 4, 5)
@@ -271,7 +271,7 @@ def pi_address(text):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Tin Can Alley")
+    parser = argparse.ArgumentParser(description="IR Laser Blaster shooting gallery")
     parser.add_argument("--pi", type=pi_address, help=f"receiver address (default {DEFAULT_PI})")
     parser.add_argument("--port", type=port_number, default=8000, help="port on this laptop (default 8000)")
     parser.add_argument("--music-dir", type=Path, help="folder with your own MP3s (default music/)")
@@ -298,7 +298,7 @@ def main(argv=None):
     if not music_dir.is_dir():
         print(f"No music folder at {music_dir}, so the default song will play.")
     pi = args.pi or pi_address(DEFAULT_PI)
-    print(f"Tin Can Alley is open at {url}")
+    print(f"The shooting gallery is open at {url}")
     print(f"Looking for the receiver at {pi[0]}. Close this window to stop the game.")
     Relay(pi, hub).start()
     if not args.no_browser:

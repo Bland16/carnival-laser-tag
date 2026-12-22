@@ -1,6 +1,6 @@
 <div align="center">
 
-# Infrared Laser Tag Blaster
+# IR Laser (LED) Blaster
 
 **3D-printed, built from two 555 timers, with no microcontroller inside.**
 
@@ -46,9 +46,9 @@ Let go of the trigger and the blaster fires one invisible flash of infrared ligh
 
 ## Bonus: something to shoot at
 
-![Tin Can Alley: stacked tin cans on gold planks under string lights, with an aiming ring](docs/media/game.png)
+![The shooting gallery game: stacked tin cans on gold planks under string lights, with an aiming ring](docs/media/game.png)
 
-**Tin Can Alley** is a small shooting gallery for your laptop. Fire at the sensor while the ring is over a can.
+The **shooting gallery** is a small game for your laptop. Fire at the sensor while the ring is over a can.
 
 Install [Python](https://www.python.org/downloads/) 3.10 or newer, download this repo and double-click `play.bat`. On Mac or Linux, run `python3 laptop/play.py`. No blaster yet? Click or press Space to shoot. M mutes the sound.
 

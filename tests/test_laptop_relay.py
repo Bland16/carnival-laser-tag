@@ -125,7 +125,7 @@ def test_a_silent_pi_counts_as_lost(hub, port, monkeypatch):
 
 def test_static_files(port):
     home = get(port, "/")
-    assert home.status == 200 and b"Tin Can Alley" in home.read()
+    assert home.status == 200 and b"Shooting Gallery" in home.read()
     script = get(port, "/game/js/main.js")
     assert script.getheader("Content-Type").startswith("text/javascript")
     assert script.getheader("Cache-Control") == "no-cache"
@@ -178,7 +178,7 @@ def test_second_copy_reuses_the_running_game(port):
 
 
 def test_receiver_address():
-    assert play.pi_address("tincan.local") == ("tincan.local", 8765)
+    assert play.pi_address("blaster.local") == ("blaster.local", 8765)
     assert play.pi_address("http://10.12.194.1:9000/") == ("10.12.194.1", 9000)
     for bad in ("pi:abc", "pi:99999", ""):
         with pytest.raises(ValueError):
