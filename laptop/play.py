@@ -1,4 +1,4 @@
-"""IR Laser Blaster: serves the shooting gallery game on this laptop and passes on hits from the Pi."""
+"""IR LED Blaster: serves the shooting gallery game on this laptop and passes on hits from the Pi."""
 
 import argparse
 import http.client
@@ -271,7 +271,7 @@ def pi_address(text):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="IR Laser Blaster shooting gallery")
+    parser = argparse.ArgumentParser(description="IR LED Blaster shooting gallery")
     parser.add_argument("--pi", type=pi_address, help=f"receiver address (default {DEFAULT_PI})")
     parser.add_argument("--port", type=port_number, default=8000, help="port on this laptop (default 8000)")
     parser.add_argument("--music-dir", type=Path, help="folder with your own MP3s (default music/)")

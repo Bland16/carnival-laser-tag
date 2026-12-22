@@ -1,4 +1,4 @@
-"""IR Laser Blaster receiver: watches a TSOP38238 and streams each hit to the laptop.
+"""IR LED Blaster receiver: watches a TSOP38238 and streams each hit to the laptop.
 
 Runs on the Raspberry Pi. Settings come from the environment (see blaster.env).
 """

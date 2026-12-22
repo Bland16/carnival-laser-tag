@@ -1,5 +1,5 @@
 [Unit]
-Description=IR Laser Blaster receiver
+Description=IR LED Blaster receiver
 After=network.target
 
 [Service]

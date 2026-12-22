@@ -35,7 +35,7 @@ We printed primarily on **Bambu Lab X1 Carbon and P2S printers**, using both **P
 ## Hardware and electronics to have on hand
 
 - Populated 60 × 80 mm main board, 5 mm IR emitter and a small amount of hot glue for securing the boards.
-- 12 mm momentary push button with retaining nut. For haptic feedback, use the 20 × 80 mm grip board and four 10 mm coin motors.
+- 12 mm momentary push button with retaining nut. For haptic feedback, use the 20 × 80 mm grip board and three 10 mm coin motors.
 - Two-cell CR123A holder, two 3 V CR123A cells, a two-terminal rocker switch and insulated wiring.
 - M3 hardware: three housing bolts with matching hex nuts, two short grip screws for the split mount, and two drawer screws suited to the printed pilot holes. Check engagement on the dry fit. We designed around 16 mm and 25–30 mm hardware; the lengths aren't interchangeable at every location.
 - Optional clear acrylic for the two side windows and top window. Measure the printed recesses before cutting, especially if using a modified cover.

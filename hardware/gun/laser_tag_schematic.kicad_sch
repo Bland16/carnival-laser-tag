@@ -5,7 +5,7 @@
 	(uuid "a4c9586e-87ec-4459-b977-00f7a24dd7e6")
 	(paper "A5")
 	(title_block
-		(title "IR Laser (LED) Blaster")
+		(title "IR LED Blaster")
 		(date "2026-12-21")
 		(rev "1")
 	)
